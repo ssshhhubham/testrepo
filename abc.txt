@@ -1,0 +1,14 @@
+git status
+git add
+git add.
+git commit -m
+git conifg --global user.name or user.email
+git oush
+git pull
+git clone
+git checkout 
+git branch
+git merge
+git rebase 
+git log
+gir diff
